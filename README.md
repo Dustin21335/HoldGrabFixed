@@ -1,4 +1,4 @@
-# HoldGrabFixed
+# [HoldGrabFixed](https://thunderstore.io/c/lethal-company/p/Dustin/HoldGrabFixed/)
 
 A Lethal Company mod that adds a hold grab for items.
 
