@@ -19,7 +19,7 @@ namespace HoldGrabFixed
         {
             Logger = base.Logger;
             ConfigEnabled = Config.Bind("GrabHoldFixed", "Enabled", true, "Whether the hold grab functionality is enabled.");
-            ConfigGrabHoldTime = Config.Bind("GrabHoldFixed", "HoldTime", 0.1f, "Time required to hold Interact to pick up items.");
+            ConfigGrabHoldTime = Config.Bind("GrabHoldFixed", "HoldTime", 0.2f, "Time required to hold Interact to pick up items.");
             ConfigDebug = Config.Bind("GrabHoldFixed", "Debug", false, "Whether to enable debug logging.");
             Harmony.CreateAndPatchAll(Assembly.GetExecutingAssembly());
             Logger.LogInfo($"{MyPluginInfo.PLUGIN_NAME} v{MyPluginInfo.PLUGIN_VERSION} is loaded!");
